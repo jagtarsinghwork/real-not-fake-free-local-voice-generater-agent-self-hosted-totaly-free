@@ -1,6 +1,8 @@
 # Public release checklist
 
-This folder may not yet be a Git repository. Initialize and select files deliberately; inspect `git status`, `git diff --cached` and `git ls-files` before publishing. Do not blindly add the entire workspace. The existing `.gitignore` excludes models, environments, recordings, outputs, data, frontend builds and environment secrets; exclusions do not remove files already tracked.
+**Private testing exception:** six reference WAV files are intentionally tracked in this private repository; see [Private voice references](PRIVATE_VOICE_REFERENCES.md). Remove them from published history before a public release.
+
+This folder may not yet be a Git repository. Initialize and select files deliberately; inspect `git status`, `git diff --cached` and `git ls-files` before publishing. Do not blindly add the entire workspace. The existing `.gitignore` excludes models, environments, most recordings and outputs, data, frontend builds and environment secrets; exclusions do not remove files already tracked.
 
 Publish application source, frontend source/lockfile, setup scripts, model hash manifests, tests, deployment examples and reviewed documentation/notices. Never publish recordings, custom references, generated personal audio, SQLite databases, actual environment files, keys or private audit reports. Remove any private paths or product details from documentation first. If a secret was ever committed, rotate it; deleting the file is insufficient.
 

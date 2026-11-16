@@ -1,14 +1,25 @@
 .venv/
 indus-pocket-tts/
-outputs/
+# Only the approved Komal reference is shared in the private repository.
+outputs/*
+!outputs/recording_audit/
+outputs/recording_audit/*
+!outputs/recording_audit/reference_candidates/
+outputs/recording_audit/reference_candidates/*
+!outputs/recording_audit/reference_candidates/candidate_01.wav
 __pycache__/
 *.pyc
 .DS_Store
 *.log
 models/
 
-# Personal voice reference recordings
-recordings/
+# Private-repository reference allowlist; all other recordings stay ignored.
+recordings/*
+!recordings/Meera.wav
+!recordings/Tara.wav
+!recordings/Kavya.wav
+!recordings/Naina.wav
+!recordings/Riya.wav
 
 .venv-clone/
 

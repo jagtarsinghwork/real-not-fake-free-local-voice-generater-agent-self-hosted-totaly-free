@@ -1,0 +1,26 @@
+{
+  "outputs/recording_audit/reference_candidates/candidate_01.wav": {
+    "bytes": 524200,
+    "sha256": "1f68d8a1339f0c401f7036133392387bcb635be8c10e9979264ffbc5fd181174"
+  },
+  "recordings/Meera.wav": {
+    "bytes": 480078,
+    "sha256": "7d31851def476ffa8f8adf538a0c5688fa4849b6e6d1eb899fd664a7b2546a60"
+  },
+  "recordings/Tara.wav": {
+    "bytes": 480078,
+    "sha256": "400fc41fb623c46715b2c9a2a76cee15906e95f66aa4df923eec6174b1a93cfa"
+  },
+  "recordings/Kavya.wav": {
+    "bytes": 480078,
+    "sha256": "110085c42fc5abbb087b63087f4e750a8fbd5c455e8908c7133561479132895b"
+  },
+  "recordings/Naina.wav": {
+    "bytes": 480078,
+    "sha256": "f4786c5db97fcfd5831211a7dfaa82b4718eac255aa05c88f7d5a5d7d1005de3"
+  },
+  "recordings/Riya.wav": {
+    "bytes": 480078,
+    "sha256": "424a328013f400256fa0767e5cc62255867a8c8f832b471d4bb099b68026ed12"
+  }
+}

@@ -1,6 +1,6 @@
 # Models and open-source attribution
 
-Indus Voice Studio is an independent integration project, not an official product of or endorsed by the upstream organizations below. We integrate existing models; we do not claim to have trained them.
+HAV-VOICE-GENERATER-TESTER-FOR-R&D is an independent integration project, not an official product of or endorsed by the upstream organizations below. We integrate existing models; we do not claim to have trained them.
 
 ## Hindi speech
 

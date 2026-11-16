@@ -1,4 +1,4 @@
-# Indus Voice Studio
+# HAV-VOICE-GENERATER-TESTER-FOR-R&D
 
 Self-hosted Hindi text-to-speech, consent-based voice cloning and product voice answers, with a React + TypeScript interface and a Python API. Runs locally on macOS Apple Silicon; includes deployment configuration for Ubuntu NVIDIA hosts and a Vercel frontend.
 

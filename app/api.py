@@ -148,7 +148,7 @@ async def lifespan(app):
 API_KEY=os.getenv('TTS_API_KEY','')
 if os.getenv('TTS_PUBLIC','0')=='1' and len(API_KEY)<32:
     raise RuntimeError('Public mode requires TTS_API_KEY with at least 32 characters')
-app = FastAPI(title='Local Indus TTS', lifespan=lifespan)
+app = FastAPI(title='HAV-VOICE-GENERATER-TESTER-FOR-R&D', lifespan=lifespan)
 @app.middleware('http')
 async def authenticate(request: HTTPRequest, call_next):
     protected = request.url.path.startswith(('/tts','/qa','/kb','/library','/health','/docs','/openapi','/redoc','/admin'))

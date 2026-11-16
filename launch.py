@@ -20,9 +20,9 @@ def healthy():
 def main():
     if healthy():
         webbrowser.open(URL)
-        print('Indus Voice is already running. Open ' + URL)
+        print('HAV-VOICE-GENERATER-TESTER-FOR-R&D is already running. Open ' + URL)
         return
-    print('Starting Indus Voice. Loading Inaya can take a minute…', flush=True)
+    print('Starting HAV-VOICE-GENERATER-TESTER-FOR-R&D. Loading Inaya can take a minute…', flush=True)
     process = subprocess.Popen([sys.executable, '-m', 'uvicorn', 'app.api:app', '--host', '127.0.0.1', '--port', '8000', '--workers', '1', '--no-proxy-headers'], cwd=ROOT)
     try:
         for _ in range(120):

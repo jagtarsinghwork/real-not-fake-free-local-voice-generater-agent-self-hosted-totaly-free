@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /about.html
+Disallow: /api/
+Disallow: /library
+Disallow: /kb

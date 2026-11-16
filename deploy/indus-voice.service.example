@@ -1,0 +1,16 @@
+[Unit]
+Description=Indus Voice backend
+After=network.target
+
+[Service]
+Type=simple
+User=YOUR_LINUX_USER
+WorkingDirectory=/home/YOUR_LINUX_USER/indus-voice-agent
+EnvironmentFile=/home/YOUR_LINUX_USER/indus-voice-agent/deploy/backend.env
+ExecStart=/home/YOUR_LINUX_USER/indus-voice-agent/.venv/bin/python -m uvicorn app.api:app --host 127.0.0.1 --port 8000 --workers 1 --no-proxy-headers
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=20
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,23 @@
+.venv/
+indus-pocket-tts/
+outputs/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+models/
+
+# Personal voice reference recordings
+recordings/
+
+.venv-clone/
+
+frontend/node_modules/
+frontend/dist/
+data/
+.env
+.env.*
+!.env.example
+
+deploy/backend.env
+frontend/*.tsbuildinfo

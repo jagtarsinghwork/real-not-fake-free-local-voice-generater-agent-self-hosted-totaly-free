@@ -1,0 +1,12 @@
+[
+  {
+    "question": "आपके उत्पाद की कीमत क्या है?",
+    "aliases": ["What is the price of your product?", "price kitna hai"],
+    "answer_hi": "यह उदाहरण है। उपयोग से पहले यहाँ अपने उत्पाद की सही कीमत लिखें।"
+  },
+  {
+    "question": "मदद कैसे मिलेगी?",
+    "aliases": ["How can I contact support?", "help kaise milegi"],
+    "answer_hi": "यह उदाहरण है। यहाँ अपने उत्पाद की सहायता प्रक्रिया लिखें।"
+  }
+]

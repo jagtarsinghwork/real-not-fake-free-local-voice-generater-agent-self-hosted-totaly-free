@@ -1,0 +1,30 @@
+Indus Voice Studio is an independent integration project. It is not an official
+product of Indus Labs, Kyutai, hexgrad, Resemble AI, Microsoft, Xenova/Hugging Face,
+or the Open Home Foundation. Their names identify the third-party components.
+No endorsement is implied.
+
+The root MIT license applies only to original project code/documentation for
+which contributors hold rights. It does not relicense downloaded model weights,
+voice recordings, user documents, dependencies or upstream components.
+
+Indus Pocket TTS by Indus Labs derives from Kyutai Pocket TTS. Indus's changes
+include Hindi/Hinglish fine-tuning, a new tokenizer, distillation from 24 to 6
+layers, and removal of the audio encoder. Model weights are CC BY 4.0 and the
+release also incorporates Kyutai's prohibited-use conditions. This project
+integrates pinned weights without training or modifying them and adds a UI,
+reference-conditioned synthesis, retrieval, caching and audio post-processing.
+
+Kokoro-82M by hexgrad uses Apache-2.0 weights; kokoro-onnx and its conversion
+artifacts are provided by thewh1teagle. Chatterbox and Perth are by Resemble AI.
+Multilingual E5 is by the E5 authors (Microsoft Research); this project uses
+Xenova's quantized ONNX conversion of multilingual-e5-small.
+
+Piper runtime is GPL-3.0-or-later. Priyamvada's model card names a noncommercial
+dataset license and is not sufficient commercial clearance. It is excluded from
+the bootstrap and disabled when TTS_COMMERCIAL=1. Existing research installations
+may still have it. Kokoro's phonemizer includes eSpeak NG; FFmpeg license obligations
+depend on its build. GPL components must not be relabeled as MIT.
+
+Personal reference recordings and generated user audio are NOT supplied under
+this repository's license and must not be added to a public release by default.
+See THIRD_PARTY_NOTICES.md and docs/COMMERCIAL_USE.md for sources and limitations.

@@ -1,0 +1,20 @@
+{
+  "source": "https://huggingface.co/rhasspy/piper-voices/tree/main/hi/hi_IN/priyamvada/medium",
+  "files": [
+    {
+      "path": "models/piper/priyamvada.onnx",
+      "bytes": 63516050,
+      "sha256": "aa63bcf2cd493b55a450f280e23cf77f03afc9af7015e6e5acd43b652f166c88"
+    },
+    {
+      "path": "models/piper/priyamvada.onnx.json",
+      "bytes": 4973,
+      "sha256": "5efc0ccf7529f3528996d46e0fac1f969f681d44a8e55bfa6236ff8841b5d52d"
+    },
+    {
+      "path": "models/piper/MODEL_CARD",
+      "bytes": 307,
+      "sha256": "8ce0324466010a59127fe8cab16416befcca136abf4b57ebd8ad5a2033c2021e"
+    }
+  ]
+}
